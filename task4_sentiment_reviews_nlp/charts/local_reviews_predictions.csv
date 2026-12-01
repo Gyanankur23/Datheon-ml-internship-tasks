@@ -1,0 +1,11 @@
+review_id,actual_label,predicted,correct,confidence,review_text
+1,positive,positive,True,0.538,"The product quality is exceptional, exceeded all my expectations!"
+2,negative,negative,True,0.611,Terrible customer service and the item arrived completely damaged.
+3,neutral,positive,n/a,0.569,"Average performance, decent for the price point but nothing special."
+4,positive,positive,True,0.638,"Absolutely love this! Easy to setup, robust, and works flawlessly."
+5,negative,positive,False,0.544,Stopped working after two days. Extremely disappointed with the purchase.
+6,positive,positive,True,0.528,Customer support helped resolve my setup question within ten minutes.
+7,negative,negative,True,0.504,Delivery was slow and package was missing one adapter cable.
+8,positive,positive,True,0.612,Clean interface and intuitive controls. Highly recommended for students.
+9,negative,positive,False,0.519,"Not worth the money, plenty of better alternatives available."
+10,positive,positive,True,0.672,Great value and durable build. Would definitely purchase again.
