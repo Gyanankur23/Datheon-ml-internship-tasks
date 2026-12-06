@@ -66,7 +66,8 @@ feature_cols = [
     "population_per_household",
     "log_population",
 ]
-X = df[feature_cols]
+categorical_cols = ["ocean_proximity"]
+X = df[feature_cols + categorical_cols]
 y = df["median_house_value"]
 
 # ------------------------------------------------- 3. Correlation heatmap
@@ -90,7 +91,16 @@ numeric_pipe = Pipeline(
         ("scaler", StandardScaler()),
     ]
 )
-preprocessor = ColumnTransformer([("num", numeric_pipe, feature_cols)])
+preprocessor = ColumnTransformer(
+    [
+        ("num", numeric_pipe, feature_cols),
+        (
+            "cat",
+            OneHotEncoder(handle_unknown="ignore", sparse_output=False),
+            categorical_cols,
+        ),
+    ]
+)
 
 # ------------------------------------------------- 5. Model comparison
 alphas = np.logspace(-3, 3, 13)
