@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Datheon ML Internship — Live Demo</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- scroll progress -->
+<div id="progress"></div>
+
+<!-- ================= NAV ================= -->
+<nav>
+  <div class="nav-inner">
+    <a class="brand" href="#top">Datheon<span>ML Tasks</span></a>
+    <div class="nav-links">
+      <a href="#overview">Overview</a>
+      <a href="#task1">Task 1</a>
+      <a href="#task2">Task 2</a>
+      <a href="#task3">Task 3</a>
+      <a href="#task4">Task 4</a>
+      <a href="#demo" class="nav-cta">Live Demo</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO / 3D ================= -->
+<header id="top">
+  <canvas id="bg3d"></canvas>
+  <div class="hero-content">
+    <p class="eyebrow">Datheon · Machine Learning &amp; Data Science Internship</p>
+    <h1>4 tasks.<br/><span class="grad">Real models.</span><br/>Real charts.</h1>
+    <p class="sub" id="typed"></p>
+    <div class="hero-btns">
+      <a href="#task1" class="btn btn-primary">Explore the tasks</a>
+      <a href="#demo" class="btn btn-ghost">Try live sentiment&nbsp;→</a>
+      <a class="btn btn-link" href="https://github.com/Gyanankur23/Datheon-ml-internship-tasks" target="_blank" rel="noopener">GitHub repo ↗</a>
+    </div>
+    <div class="hero-stats">
+      <div><b data-count="4">0</b><span>tasks completed</span></div>
+      <div><b data-count="0.836" data-dec="3">0</b><span>best ROC-AUC</span></div>
+      <div><b data-count="0.828" data-dec="3">0</b><span>sentiment accuracy</span></div>
+    </div>
+  </div>
+  <div class="scroll-hint">scroll ↓</div>
+</header>
+
+<main>
+
+<!-- ================= OVERVIEW ================= -->
+<section id="overview" class="section">
+  <div class="wrap">
+    <p class="kicker">01 · Overview</p>
+    <h2>What this is</h2>
+    <p class="lead">
+      Four end-to-end machine learning pipelines built for the Datheon
+      <em>Machine Learning &amp; Data Science Internship</em> task pack —
+      from a beginner Iris benchmark to an imbalanced churn classifier and an
+      NLP sentiment model you can test live on this page.
+    </p>
+    <div class="tech-row">
+      <span>Python</span><span>Scikit-Learn</span><span>Pandas</span>
+      <span>NumPy</span><span>Seaborn / Matplotlib</span><span>imbalanced-learn</span>
+      <span>XGBoost</span><span>NLTK</span><span>TF-IDF</span>
+    </div>
+    <div class="pipeline-diagram" aria-label="ML pipeline">
+      <div class="pipe-step"><b>Load</b><span>raw CSV</span></div><i>→</i>
+      <div class="pipe-step"><b>Clean</b><span>impute · encode</span></div><i>→</i>
+      <div class="pipe-step"><b>Engineer</b><span>scale · features</span></div><i>→</i>
+      <div class="pipe-step"><b>Train</b><span>models + CV</span></div><i>→</i>
+      <div class="pipe-step"><b>Evaluate</b><span>metrics + charts</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TASK 1 ================= -->
+<section id="task1" class="section alt">
+  <div class="wrap">
+    <div class="task-head reveal">
+      <div>
+        <p class="kicker">02 · Task 1 · Beginner</p>
+        <h2>Multi-Class Classification <em>— Iris</em></h2>
+      </div>
+      <span class="badge badge-green">Done</span>
+    </div>
+    <p class="lead">
+      End-to-end classification pipeline: pairplot exploration, StandardScaler
+      normalization, 80/20 stratified split, then Logistic Regression and
+      Decision Tree benchmarks with confusion matrices and decision boundaries.
+    </p>
+
+    <div class="metrics">
+      <div class="metric reveal"><b data-count="93.3" data-dec="1" data-suffix="%">0</b><span>Accuracy</span></div>
+      <div class="metric reveal"><b data-count="93.3" data-dec="1" data-suffix="%">0</b><span>Precision</span></div>
+      <div class="metric reveal"><b data-count="93.3" data-dec="1" data-suffix="%">0</b><span>Recall</span></div>
+      <div class="metric reveal"><b data-count="93.3" data-dec="1" data-suffix="%">0</b><span>F1-Score</span></div>
+    </div>
+
+    <div class="learned reveal">
+      <b>What I learned:</b> scaling must happen after the train/test split —
+      otherwise information leaks and your metrics lie. Also, a decision
+      boundary plot teaches you more about a model than any single number.
+    </div>
+
+    <div class="chips">
+      <span>StandardScaler</span><span>train_test_split 80/20</span>
+      <span>LogisticRegression</span><span>DecisionTreeClassifier</span>
+      <span>classification_report</span><span>confusion matrix heatmap</span>
+    </div>
+
+    <div class="gallery">
+      <figure class="reveal"><img src="assets/t1_pairplot.png" alt="Iris pairplot" data-full="assets/t1_pairplot.png" /><figcaption>Pairplot — species separation</figcaption></figure>
+      <figure class="reveal"><img src="assets/t1_confusion_matrices.png" alt="Iris confusion matrices" data-full="assets/t1_confusion_matrices.png" /><figcaption>Confusion matrices — both models</figcaption></figure>
+      <figure class="reveal"><img src="assets/t1_decision_boundaries.png" alt="Decision boundaries" data-full="assets/t1_decision_boundaries.png" /><figcaption>Decision boundaries (petal features)</figcaption></figure>
+    </div>
+    <a class="gh-link" href="https://github.com/Gyanankur23/Datheon-ml-internship-tasks/tree/main/task1_iris_multiclass_classification" target="_blank" rel="noopener">View Task 1 code on GitHub ↗</a>
+  </div>
+</section>
+
+<!-- ================= TASK 2 ================= -->
+<section id="task2" class="section">
+  <div class="wrap">
+    <div class="task-head reveal">
+      <div>
+        <p class="kicker">03 · Task 2 · Beginner</p>
+        <h2>House Price Regression <em>— Ridge &amp; Lasso</em></h2>
+      </div>
+      <span class="badge badge-green">Done</span>
+    </div>
+    <p class="lead">
+      Predicting California median house values: feature engineering
+      (rooms/bedrooms per household, log population), median imputation,
+      one-hot encoding for <code>ocean_proximity</code>, and OLS vs Ridge vs
+      Lasso tuned with GridSearchCV over 13 alphas.
+    </p>
+
+    <div class="table-wrap reveal">
+      <table>
+        <thead><tr><th>Model</th><th>RMSE</th><th>MAE</th><th>R²</th></tr></thead>
+        <tbody>
+          <tr><td>OLS (Linear Regression)</td><td>69,043</td><td>49,645</td><td>0.636</td></tr>
+          <tr><td>Ridge (L2)</td><td>69,050</td><td>49,652</td><td>0.636</td></tr>
+          <tr><td>Lasso (L1)</td><td>69,046</td><td>49,648</td><td>0.636</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="learned reveal">
+      <b>What I learned:</b> "boring" preprocessing is where the points are.
+      One-hot encoding <code>ocean_proximity</code> nudged R² from 0.628 → 0.636,
+      and residual plots showed me whether the model is honest or just memorizing.
+    </div>
+
+    <div class="chips">
+      <span>SimpleImputer</span><span>StandardScaler</span><span>OneHotEncoder</span>
+      <span>GridSearchCV · 13 alphas</span><span>Ridge / Lasso</span>
+      <span>RMSE · MAE · R²</span>
+    </div>
+
+    <div class="gallery">
+      <figure class="reveal"><img src="assets/t2_correlation_heatmap.png" alt="Correlation heatmap" data-full="assets/t2_correlation_heatmap.png" /><figcaption>Correlation heatmap</figcaption></figure>
+      <figure class="reveal"><img src="assets/t2_predicted_vs_actual.png" alt="Predicted vs actual" data-full="assets/t2_predicted_vs_actual.png" /><figcaption>Predicted vs actual — all 3 models</figcaption></figure>
+      <figure class="reveal"><img src="assets/t2_residual_analysis.png" alt="Residual analysis" data-full="assets/t2_residual_analysis.png" /><figcaption>Residual analysis — best model</figcaption></figure>
+    </div>
+    <a class="gh-link" href="https://github.com/Gyanankur23/Datheon-ml-internship-tasks/tree/main/task2_housing_price_regression" target="_blank" rel="noopener">View Task 2 code on GitHub ↗</a>
+  </div>
+</section>
+
+<!-- ================= TASK 3 ================= -->
+<section id="task3" class="section alt">
+  <div class="wrap">
+    <div class="task-head reveal">
+      <div>
+        <p class="kicker">04 · Task 3 · Intermediate</p>
+        <h2>Customer Churn Classifier <em>— RF &amp; XGBoost</em></h2>
+      </div>
+      <span class="badge badge-green">ROC-AUC 0.836</span>
+    </div>
+    <p class="lead">
+      Telco churn prediction under severe class imbalance (~27% positives).
+      One-hot encoded 15 categoricals into 45 features, SMOTE-balanced the
+      training fold, and benchmarked Random Forest vs XGBoost with 5-fold
+      stratified CV.
+    </p>
+
+    <div class="metrics">
+      <div class="metric reveal"><b data-count="83.6" data-dec="1" data-suffix="%">0</b><span>RF Test ROC-AUC</span></div>
+      <div class="metric reveal"><b data-count="83.2" data-dec="1" data-suffix="%">0</b><span>XGB Test ROC-AUC</span></div>
+      <div class="metric reveal"><b data-count="77.2" data-dec="1" data-suffix="%">0</b><span>RF Accuracy</span></div>
+      <div class="metric reveal"><b data-count="78.1" data-dec="1" data-suffix="%">0</b><span>XGB Accuracy</span></div>
+    </div>
+
+    <div class="learned reveal">
+      <b>What I learned:</b> check class distribution first — always. A model
+      that always predicts "no churn" looks decent on accuracy but is useless.
+      SMOTE on train only, never test, or your metrics leak.
+    </div>
+
+    <div class="chips">
+      <span>OneHotEncoder</span><span>SMOTE</span><span>RandomForest 300 trees</span>
+      <span>XGBClassifier</span><span>StratifiedKFold</span><span>ROC-AUC</span>
+      <span>feature_importances_</span>
+    </div>
+
+    <div class="gallery">
+      <figure class="reveal"><img src="assets/t3_roc_curves.png" alt="ROC curves" data-full="assets/t3_roc_curves.png" /><figcaption>ROC curves — both models</figcaption></figure>
+      <figure class="reveal"><img src="assets/t3_confusion_matrices.png" alt="Churn confusion matrices" data-full="assets/t3_confusion_matrices.png" /><figcaption>Confusion matrices</figcaption></figure>
+      <figure class="reveal"><img src="assets/t3_feature_importances.png" alt="Feature importances" data-full="assets/t3_feature_importances.png" /><figcaption>Top-10 feature importances</figcaption></figure>
+    </div>
+    <a class="gh-link" href="https://github.com/Gyanankur23/Datheon-ml-internship-tasks/tree/main/task3_telco_customer_churn" target="_blank" rel="noopener">View Task 3 code on GitHub ↗</a>
+  </div>
+</section>
+
+<!-- ================= TASK 4 ================= -->
+<section id="task4" class="section">
+  <div class="wrap">
+    <div class="task-head reveal">
+      <div>
+        <p class="kicker">05 · Task 4 · Intermediate</p>
+        <h2>Sentiment Analysis <em>— TF-IDF + NB / LogReg</em></h2>
+      </div>
+      <span class="badge badge-green">Acc 82.8%</span>
+    </div>
+    <p class="lead">
+      First NLP pipeline: text cleaning (HTML strip, punctuation, stopwords),
+      TF-IDF vectors (top 5000 features, unigrams + bigrams), then
+      Multinomial Naive Bayes vs Logistic Regression on 2,000 labeled
+      movie reviews.
+    </p>
+
+    <div class="metrics">
+      <div class="metric reveal"><b data-count="81.2" data-dec="1" data-suffix="%">0</b><span>Naive Bayes acc.</span></div>
+      <div class="metric reveal"><b data-count="82.8" data-dec="1" data-suffix="%">0</b><span>LogReg acc.</span></div>
+      <div class="metric reveal"><b data-count="5000">0</b><span>TF-IDF features</span></div>
+      <div class="metric reveal"><b data-count="2000">0</b><span>Training reviews</span></div>
+    </div>
+
+    <div class="learned reveal">
+      <b>What I learned:</b> the provided CSV had only 10 rows — too small to
+      train on. I trained on the NLTK movie_reviews corpus and kept the file
+      for live demo inputs instead. Small data forces honest decisions.
+    </div>
+
+    <div class="chips">
+      <span>regex cleaning</span><span>stopword removal</span>
+      <span>TfidfVectorizer 5000</span><span>ngram (1,2)</span>
+      <span>MultinomialNB</span><span>LogisticRegression</span>
+      <span>predict_sentiment()</span>
+    </div>
+
+    <div class="gallery">
+      <figure class="reveal"><img src="assets/t4_confusion_matrices.png" alt="Sentiment confusion matrices" data-full="assets/t4_confusion_matrices.png" /><figcaption>Confusion matrices — NB vs LogReg</figcaption></figure>
+    </div>
+
+    <div class="review-table reveal">
+      <h3>predict_sentiment() on the provided reviews</h3>
+      <table>
+        <thead><tr><th>#</th><th>Actual</th><th>Predicted</th><th>Confidence</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>positive</td><td class="pos">positive</td><td>0.54</td></tr>
+          <tr><td>2</td><td>negative</td><td class="neg">negative</td><td>0.61</td></tr>
+          <tr><td>3</td><td>neutral</td><td class="pos">positive</td><td>0.57</td></tr>
+          <tr><td>4</td><td>positive</td><td class="pos">positive</td><td>0.64</td></tr>
+          <tr><td>5</td><td>negative</td><td class="pos">positive</td><td>0.54</td></tr>
+          <tr><td>6</td><td>positive</td><td class="pos">positive</td><td>0.53</td></tr>
+          <tr><td>7</td><td>negative</td><td class="neg">negative</td><td>0.50</td></tr>
+          <tr><td>8</td><td>positive</td><td class="pos">positive</td><td>0.61</td></tr>
+          <tr><td>9</td><td>negative</td><td class="pos">positive</td><td>0.52</td></tr>
+          <tr><td>10</td><td>positive</td><td class="pos">positive</td><td>0.67</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Trained on movie reviews, so product-review phrasing is a domain shift — confidences stay near 0.5. That's the model being honest.</p>
+    </div>
+    <a class="gh-link" href="https://github.com/Gyanankur23/Datheon-ml-internship-tasks/tree/main/task4_sentiment_reviews_nlp" target="_blank" rel="noopener">View Task 4 code on GitHub ↗</a>
+  </div>
+</section>
+
+<!-- ================= LIVE DEMO ================= -->
+<section id="demo" class="section alt">
+  <div class="wrap demo-wrap">
+    <p class="kicker">06 · Live Demo</p>
+    <h2>Try the sentiment model <em>right now</em></h2>
+    <p class="lead">
+      This isn't a screenshot — the actual trained Logistic Regression model
+      (TF-IDF, 5,000 features) runs in your browser via exported weights.
+      Type any review and get a live prediction.
+    </p>
+
+    <div class="demo-box reveal">
+      <div class="demo-input-row">
+        <input id="sentInput" type="text" maxlength="300"
+               placeholder="e.g. The battery dies after an hour, total waste of money" />
+        <button id="sentBtn">Analyze</button>
+      </div>
+      <div class="demo-chips">
+        <button class="demo-chip" data-text="This product is amazing, I love it so much!">"This product is amazing!"</button>
+        <button class="demo-chip" data-text="Worst purchase ever, completely broken on arrival.">"Worst purchase ever"</button>
+        <button class="demo-chip" data-text="It is okay, nothing great but does the job.">"It is okay, does the job"</button>
+        <button class="demo-chip" data-text="Exceeded all expectations, build quality is superb and setup was effortless.">"Exceeded all expectations"</button>
+      </div>
+      <div id="sentResult" class="sent-result hidden">
+        <div class="sent-badge" id="sentBadge">—</div>
+        <div class="sent-meta">
+          <div>confidence <b id="sentConf">—</b></div>
+          <div class="prob-bar"><i id="probPos"></i></div>
+          <div class="prob-labels"><span>negative</span><span>positive</span></div>
+        </div>
+        <div id="sentTop" class="sent-top"></div>
+      </div>
+      <p id="sentStatus" class="demo-status">loading model…</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-inner">
+    <p>Built for the <b>Datheon Machine Learning &amp; Data Science Internship</b> task pack.</p>
+    <p class="foot-links">
+      <a href="https://github.com/Gyanankur23/Datheon-ml-internship-tasks" target="_blank" rel="noopener">GitHub ↗</a>
+      <span>·</span><a href="#top">back to top ↑</a>
+    </p>
+  </div>
+</footer>
+
+<!-- lightbox -->
+<div id="lightbox" class="lightbox hidden">
+  <button id="lbClose" aria-label="close">×</button>
+  <img id="lbImg" alt="chart" />
+  <p id="lbCap"></p>
+</div>
+
+<script src="vendor/three.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
