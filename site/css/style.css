@@ -252,6 +252,7 @@ footer { padding: 50px 0; border-top: 1px solid var(--card-border); }
 .foot-links a { color: var(--accent); text-decoration: none; }
 .foot-links a:hover { text-decoration: underline; }
 .foot-links span { margin: 0 8px; }
+.foot-credit { color: var(--accent2); font-weight: 700; }
 
 .lightbox {
   position: fixed; inset: 0; z-index: 200; background: rgba(5,7,14,.92);
